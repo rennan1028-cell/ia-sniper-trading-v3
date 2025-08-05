@@ -1,0 +1,1 @@
+# IA de Sinais Polarium - Nova Versão

@@ -1,0 +1,1 @@
+// Lógica JS principal da nova IA
